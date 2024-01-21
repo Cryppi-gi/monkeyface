@@ -1,0 +1,26 @@
+{
+    "name": "Glenn Miller",
+    "age": 40,
+    "address": {
+        "street": "Matthew Place",
+        "city": "Jonathanborough",
+        "state": "Nevada",
+        "zip": "46408"
+    },
+    "contact": {
+        "phone": "+1-684-746-4702x46995",
+        "servicePhone": "800805921"
+    },
+    "birthday": "1985-21-04",
+    "ip": "158.119.178.252",
+    "foo": "bar",
+    "profile": {
+        "about": "She strong wind include work group. Goal rate feeling country clearly.\nStrategy pay above management. Until human class cold thousand doctor stop north. Might ball leg decision focus.",
+        "bio": "Grow actually same high before throw. The assume relate theory free. Lead among I quickly experience. Wear inside able worry want sort."
+    },
+    "apiKey": "5cf5822df974d24ed346a93c123bd306063104eb50d824a89f7f3317fd4ea9a5",
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
