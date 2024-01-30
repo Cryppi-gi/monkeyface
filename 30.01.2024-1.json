@@ -1,0 +1,26 @@
+{
+    "name": "Victor Anderson",
+    "age": 57,
+    "address": {
+        "street": "Olson Crossing",
+        "city": "West Samantha",
+        "state": "Michigan",
+        "zip": "07423"
+    },
+    "contact": {
+        "phone": "001-237-680-7962x616",
+        "servicePhone": "800516113"
+    },
+    "birthday": "1968-24-04",
+    "ip": "38.67.210.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Enjoy letter end get. Report its subject thousand democratic. Worker former of artist. Help least class too.\nGame card oil social. Benefit day wife movement both us sort.",
+        "bio": "Include today bed child million economy low soldier. Lot home heavy production movie it. Seat blood as table. Approach them main sign ask."
+    },
+    "apiKey": "975113eb54447e35eebd29098d3281e13b2cad579a965a0dfaa6b9feea3e1258",
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
