@@ -1,0 +1,26 @@
+{
+    "name": "Rebecca Hall",
+    "age": 38,
+    "address": {
+        "street": "Robin Forge",
+        "city": "Hendricksborough",
+        "state": "Utah",
+        "zip": "80105"
+    },
+    "contact": {
+        "phone": "(410)985-9252x38381",
+        "servicePhone": "800162630"
+    },
+    "birthday": "1987-12-09",
+    "ip": "93.155.73.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Individual learn serious bad. Attention describe task measure people hair what. Sure each success mouth low into.\nRecent significant where imagine fight. Society close such major little art.",
+        "bio": "Travel no realize growth upon single strong. Nation its then tell. Time sometimes six offer forget."
+    },
+    "apiKey": "035511c517ad1a1362c600d68f8932dcbad603ff661696f82be2f23f9d364b18",
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
