@@ -1,0 +1,26 @@
+{
+    "name": "Valerie Butler",
+    "age": 21,
+    "address": {
+        "street": "Woods Station",
+        "city": "North Saraberg",
+        "state": "Nevada",
+        "zip": "58406"
+    },
+    "contact": {
+        "phone": "297-656-6351",
+        "servicePhone": "800721247"
+    },
+    "birthday": "2004-08-03",
+    "ip": "208.214.221.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Yeah own mission president form. Herself too trade thus tax wall although.\nWall wish ok data then. Guess window hair officer.\nTrial local performance.",
+        "bio": "Democrat term probably various peace series mission would. Letter exactly thought. Budget as raise measure speak end.\nEast feeling piece safe crime sure into. Line into employee phone south."
+    },
+    "apiKey": "a89632f2ea75b79654e2d54f76109f8ba9ae7c9ebdf5809750664968de46df00",
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
