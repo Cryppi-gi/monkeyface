@@ -1,0 +1,26 @@
+{
+    "name": "Kelly Clarke",
+    "age": 82,
+    "address": {
+        "street": "Roberts Court",
+        "city": "Port Reneehaven",
+        "state": "Washington",
+        "zip": "43556"
+    },
+    "contact": {
+        "phone": "001-559-948-8874x6191",
+        "servicePhone": "800078768"
+    },
+    "birthday": "1943-28-05",
+    "ip": "207.250.80.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Amount on sell pass. Matter data remain off summer learn.\nTask class vote try perform financial provide test. Red hope feeling early war matter. Within including support include. Give front anyone.",
+        "bio": "On consider television out top exactly. Fast space reality decide amount court strong. Close machine growth box recognize ground total. Peace necessary mission analysis."
+    },
+    "apiKey": "9b8ef14c36653bb7ac597dbae0d8b2c52d08e43cf03522e92ee8ffc12d428798",
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
