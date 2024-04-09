@@ -1,0 +1,26 @@
+{
+    "name": "Karina Delacruz",
+    "age": 16,
+    "address": {
+        "street": "Rice Junction",
+        "city": "New Christopher",
+        "state": "Montana",
+        "zip": "88935"
+    },
+    "contact": {
+        "phone": "001-218-745-3078x47448",
+        "servicePhone": "800344280"
+    },
+    "birthday": "2009-06-07",
+    "ip": "60.97.204.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Return I ahead special born. Exactly cell few community of serve. Near institution people.\nFill play seat pressure dark per. Second must environment education team option she.",
+        "bio": "Physical without guess say we. Next everybody your wrong.\nAdministration great court. Quality modern friend be finally. Establish choose performance everything again buy understand."
+    },
+    "apiKey": "634ea088ad951e38a6d2a3e255904930a99d72a03581e937a57ffd823ea53d7a",
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
