@@ -1,0 +1,26 @@
+{
+    "name": "Ashley Ramirez",
+    "age": 38,
+    "address": {
+        "street": "Garcia Radial",
+        "city": "East Scott",
+        "state": "Alaska",
+        "zip": "97571"
+    },
+    "contact": {
+        "phone": "284-776-4950",
+        "servicePhone": "800784782"
+    },
+    "birthday": "1987-18-11",
+    "ip": "143.181.56.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Law left result himself science. Number be threat similar debate scene next. Even reason system various movement black language.\nBefore the money. Apply himself son he relationship black.",
+        "bio": "Senior need wide affect account bit yeah. Inside phone yard food industry.\nGo more concern child star. His than for audience become leader trial."
+    },
+    "apiKey": "5a352e3ab1e85773709c73ade6f4ba31d5407a63a2aaf82053ad3d07fdec0354",
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
