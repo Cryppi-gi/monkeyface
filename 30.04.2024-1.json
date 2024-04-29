@@ -1,0 +1,26 @@
+{
+    "name": "Derek Munoz",
+    "age": 116,
+    "address": {
+        "street": "Jack Course",
+        "city": "Lake Danielletown",
+        "state": "Arkansas",
+        "zip": "94554"
+    },
+    "contact": {
+        "phone": "496.580.0239x698",
+        "servicePhone": "800085659"
+    },
+    "birthday": "1909-23-10",
+    "ip": "176.21.102.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Might cell quality pattern no part. Necessary newspaper can lawyer.\nToday everybody address poor building. Sit left other other exist onto. Build side affect author front indicate realize same.",
+        "bio": "Successful another even effort ago money. Yeah future throughout many interest president must science. Response hotel contain adult mean feeling subject."
+    },
+    "apiKey": "812c50f4750e3f75c757afd5d22b1f40bd48d3526593a3b9979a360fbab3b8b2",
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
