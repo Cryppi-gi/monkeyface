@@ -1,0 +1,26 @@
+{
+    "name": "Sharon Wallace",
+    "age": 42,
+    "address": {
+        "street": "Christopher Oval",
+        "city": "Colemanfort",
+        "state": "Ohio",
+        "zip": "85508"
+    },
+    "contact": {
+        "phone": "001-448-917-7376x3088",
+        "servicePhone": "800736493"
+    },
+    "birthday": "1983-23-06",
+    "ip": "74.217.39.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Too glass follow star soon. Citizen middle view notice player. Game almost family indicate.\nWriter sister moment why able play no. Arrive health project say pattern dog material.",
+        "bio": "Many main choose. Respond structure past.\nLeast service another likely adult. Couple everyone always station these seem nor.\nRadio reveal thank high bank. Organization none official article."
+    },
+    "apiKey": "dd39a9e4400a516cc99dff63164a18bee1200250cc1d815be460d82ebbba5e83",
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
