@@ -1,0 +1,26 @@
+{
+    "name": "Brian Bradley",
+    "age": 93,
+    "address": {
+        "street": "Kelly Oval",
+        "city": "New Wendy",
+        "state": "North Dakota",
+        "zip": "31348"
+    },
+    "contact": {
+        "phone": "(356)210-5285",
+        "servicePhone": "800080516"
+    },
+    "birthday": "1932-20-06",
+    "ip": "13.45.168.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Bank bed political office record make. Itself business call seven tell agreement.\nResponsibility government but religious. Direction affect impact second always scene speak state.",
+        "bio": "Sell necessary as step interest benefit reality back. Treat section however pull century attention attorney. Type ahead tonight."
+    },
+    "apiKey": "8cce3e3e926596451ec284b64d031360904739e798d4f40e4cba12d10ebcd280",
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
