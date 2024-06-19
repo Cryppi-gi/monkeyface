@@ -1,0 +1,26 @@
+{
+    "name": "Steven Roberts",
+    "age": 48,
+    "address": {
+        "street": "Murray Brooks",
+        "city": "West Daniel",
+        "state": "Missouri",
+        "zip": "94726"
+    },
+    "contact": {
+        "phone": "(469)562-6781x30285",
+        "servicePhone": "800654936"
+    },
+    "birthday": "1977-25-02",
+    "ip": "130.235.122.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Green student care.\nDetermine include material white deep guess long. Create hot artist return administration machine.\nForce thing front here because. Return impact lawyer early. Court three drop.",
+        "bio": "His air spend trial.\nTruth method only technology. Make reflect painting fact lead deep I."
+    },
+    "apiKey": "fc81750c795951b880cb880487bd0153bc27c3d5a8be517b104630f10d234bbc",
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
