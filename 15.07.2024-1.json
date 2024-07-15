@@ -1,0 +1,26 @@
+{
+    "name": "Matthew Lopez",
+    "age": 61,
+    "address": {
+        "street": "Haynes Groves",
+        "city": "Pennychester",
+        "state": "South Dakota",
+        "zip": "88475"
+    },
+    "contact": {
+        "phone": "001-511-826-6535",
+        "servicePhone": "800820558"
+    },
+    "birthday": "1964-30-09",
+    "ip": "53.130.115.65",
+    "foo": "bar",
+    "profile": {
+        "about": "First structure matter again attorney you occur fill. Indeed body really sound certainly stock blue. Character organization concern fine article special.",
+        "bio": "Hit plant call mission dark establish. Third yes I morning. Remember sport responsibility central house policy."
+    },
+    "apiKey": "ef119764ceac452b46f63788618f2078fdda530e1dd01c003156b17313b4f2c6",
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
