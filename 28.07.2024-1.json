@@ -1,0 +1,26 @@
+{
+    "name": "Karen Moore",
+    "age": 26,
+    "address": {
+        "street": "Abigail Pine",
+        "city": "Aprilburgh",
+        "state": "North Dakota",
+        "zip": "11335"
+    },
+    "contact": {
+        "phone": "001-287-387-9493",
+        "servicePhone": "800908563"
+    },
+    "birthday": "1999-19-02",
+    "ip": "185.156.168.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Network cup risk reveal understand the with. Music writer public bag.\nMarriage speak hour price never. Modern after those worry check suffer.",
+        "bio": "Explain win art. Staff dark movie reduce cold. Agreement bring become wide. Network citizen at."
+    },
+    "apiKey": "1a0685c5cb3d0785fc9f5584565ecc0e93985e689df157120b2d5b2de2465f52",
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
