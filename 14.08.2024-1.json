@@ -1,0 +1,26 @@
+{
+    "name": "Mark Fisher",
+    "age": 88,
+    "address": {
+        "street": "Snyder Crossroad",
+        "city": "Montoyabury",
+        "state": "Nebraska",
+        "zip": "02957"
+    },
+    "contact": {
+        "phone": "853-311-7717x766",
+        "servicePhone": "800218048"
+    },
+    "birthday": "1937-24-12",
+    "ip": "87.103.251.1",
+    "foo": "bar",
+    "profile": {
+        "about": "A he century memory do power expert church.\nSocial none size word popular. Paper town consumer economy Republican game war.\nVarious next course eat edge marriage.",
+        "bio": "Watch industry weight information explain company he. Everybody on on company risk defense. Ok need summer feeling participant professor."
+    },
+    "apiKey": "39b8f5aec77b4f4d4e241410949567a62ecbfebe463e1702fc3bf6188ef5caf1",
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
