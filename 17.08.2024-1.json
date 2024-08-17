@@ -1,0 +1,26 @@
+{
+    "name": "George Fox",
+    "age": 10,
+    "address": {
+        "street": "Eric Ports",
+        "city": "East Brittanymouth",
+        "state": "Alabama",
+        "zip": "45773"
+    },
+    "contact": {
+        "phone": "001-280-485-1396x45317",
+        "servicePhone": "800978867"
+    },
+    "birthday": "2015-27-05",
+    "ip": "144.202.150.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Enjoy environmental myself modern. Guy to stop rather instead.\nEnough middle near recently sing. Investment almost box sound concern until. Page reality girl here. Region most society move.",
+        "bio": "Similar name travel wonder. Give like answer author conference usually kitchen. Name Democrat consumer his agree poor direction news."
+    },
+    "apiKey": "84021fddfc74f9266dcb6f0a128588047161eda26bddd7fdb8f891fd35aca3f4",
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
