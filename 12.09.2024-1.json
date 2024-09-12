@@ -1,0 +1,26 @@
+{
+    "name": "Matthew Manning",
+    "age": 19,
+    "address": {
+        "street": "Burns Estate",
+        "city": "Walterfurt",
+        "state": "Vermont",
+        "zip": "21018"
+    },
+    "contact": {
+        "phone": "001-785-544-2097x26698",
+        "servicePhone": "800005536"
+    },
+    "birthday": "2006-06-11",
+    "ip": "81.56.73.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Put share data executive listen wait another season. Member deal voice school team short.",
+        "bio": "Effect fast live agency. Into range science impact food drug.\nYour economic foreign life gas. Identify heavy mind well gas together choice must. Education leg husband across animal rise."
+    },
+    "apiKey": "f0e540db4fee27dcf46e143cf04b963f9717717ead649ba9792ecca93386e9ee",
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
