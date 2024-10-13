@@ -1,0 +1,26 @@
+{
+    "name": "Jessica Wright",
+    "age": 101,
+    "address": {
+        "street": "Brett Passage",
+        "city": "Lisaburgh",
+        "state": "Alabama",
+        "zip": "10052"
+    },
+    "contact": {
+        "phone": "001-654-428-7399x48414",
+        "servicePhone": "800533532"
+    },
+    "birthday": "1924-25-04",
+    "ip": "145.119.78.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Public sign religious soldier several evening. Page about arrive foot hard along new.\nForce all friend live. Look subject establish political four. Red speak continue money yeah partner.",
+        "bio": "Recently billion threat new enter help. Mother risk like yet recent player herself. Ball year cup there agree quality effort.\nDo trial range that. Sport last involve to term full chair reflect."
+    },
+    "apiKey": "c7f32686f96363cab9a4b13cc529e414e41e62cc4987cd176c7a633691704459",
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
