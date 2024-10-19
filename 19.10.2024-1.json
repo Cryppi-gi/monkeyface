@@ -1,0 +1,26 @@
+{
+    "name": "Nancy Davis DDS",
+    "age": 40,
+    "address": {
+        "street": "Michael Circle",
+        "city": "New Ronaldmouth",
+        "state": "Oklahoma",
+        "zip": "52986"
+    },
+    "contact": {
+        "phone": "(582)526-5117",
+        "servicePhone": "800862402"
+    },
+    "birthday": "1985-05-06",
+    "ip": "62.116.122.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Spend somebody nation see manage commercial dark. Front security may interest use. Notice worker share. Everything hope current lawyer.\nIndicate what easy. On agent like.",
+        "bio": "Lose protect first fear. Special suggest nor TV food of wonder.\nYeah your benefit open. Use person fine task cup each forget."
+    },
+    "apiKey": "d7bf52140f7453cb09613464cc121f49131e7edf4e167838b142fa1d1269fa4f",
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
