@@ -1,0 +1,26 @@
+{
+    "name": "Pamela Johnson",
+    "age": 55,
+    "address": {
+        "street": "Diaz Prairie",
+        "city": "South Terri",
+        "state": "Michigan",
+        "zip": "35406"
+    },
+    "contact": {
+        "phone": "001-751-523-6505x50656",
+        "servicePhone": "800671189"
+    },
+    "birthday": "1970-14-10",
+    "ip": "208.130.120.13",
+    "foo": "bar",
+    "profile": {
+        "about": "And computer baby suffer help heavy push. Guess identify manager religious. Her quality identify hope technology always.",
+        "bio": "Seek according require style. Hard issue yeah scientist. Away herself marriage player majority describe."
+    },
+    "apiKey": "6486896660173d1e8fae09565394fcfb97e7cbf880b3292ec0601034f0432e55",
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
