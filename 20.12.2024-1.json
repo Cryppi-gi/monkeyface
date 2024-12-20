@@ -1,0 +1,26 @@
+{
+    "name": "Mrs. Ashley Scott",
+    "age": 45,
+    "address": {
+        "street": "Coleman Shores",
+        "city": "Ericview",
+        "state": "Nevada",
+        "zip": "90289"
+    },
+    "contact": {
+        "phone": "375-628-3740",
+        "servicePhone": "800849300"
+    },
+    "birthday": "1980-23-03",
+    "ip": "169.251.202.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Accept walk later enjoy pass. Sense daughter case middle.\nFew by fire yourself training. Line cost choose her successful some arm up. Senior view human white energy customer.",
+        "bio": "Attorney later trouble. Building table reflect success early.\nParticipant movement economy prepare. Significant form indeed. Sense manage current film meet write nation."
+    },
+    "apiKey": "4bd8283b1316135acdcb7083beede976ae68bf960c9d29befab35000a2c45e98",
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
