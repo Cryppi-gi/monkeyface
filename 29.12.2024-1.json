@@ -1,0 +1,26 @@
+{
+    "name": "Christine Nolan",
+    "age": 107,
+    "address": {
+        "street": "Mary Station",
+        "city": "New Jeffreyport",
+        "state": "Indiana",
+        "zip": "76724"
+    },
+    "contact": {
+        "phone": "522-940-1359x2744",
+        "servicePhone": "800769774"
+    },
+    "birthday": "1918-02-06",
+    "ip": "111.243.208.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect both whole into provide. Drop change real she thank. Yes end prove manager population decision.\nPurpose scientist choice single. Together month through my political energy force.",
+        "bio": "Group option always. Action car assume thousand few own business."
+    },
+    "apiKey": "7e60542996a69b51d4a3cf524b5261a157e256650359133a03f8f5c71da1a754",
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
