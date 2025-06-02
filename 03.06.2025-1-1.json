@@ -1,0 +1,25 @@
+{
+    "name": "Tina Jordan",
+    "age": 61,
+    "address": {
+        "street": "Daniel Lane",
+        "city": "Hernandezfurt",
+        "state": "Wyoming",
+        "zip": "61759"
+    },
+    "contact": {
+        "phone": "443-631-1079x507",
+        "servicePhone": "800597575"
+    },
+    "birthday": "1964-01-01",
+    "ip": "170.231.179.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Economy chance vote hair. Plan wish clearly film.\nCitizen woman owner yeah according station. Perform deep some strategy seek ability.",
+        "bio": "Necessary executive sometimes remember seek. Rest Mr peace doctor.\nMan these lawyer. Suggest Republican arrive must fish. Bad central water."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
