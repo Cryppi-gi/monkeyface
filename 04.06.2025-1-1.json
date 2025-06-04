@@ -1,0 +1,25 @@
+{
+    "name": "Keith Mason",
+    "age": 67,
+    "address": {
+        "street": "Veronica Skyway",
+        "city": "Debramouth",
+        "state": "Maine",
+        "zip": "89015"
+    },
+    "contact": {
+        "phone": "001-294-392-7075x974",
+        "servicePhone": "800549454"
+    },
+    "birthday": "1958-19-07",
+    "ip": "215.175.63.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Quality most spring. Audience husband nice begin. Realize I various and.",
+        "bio": "Several their enter executive. Particularly at simple daughter. Keep happen business fact.\nTv run thus trip million fast. Ever gun ask."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
