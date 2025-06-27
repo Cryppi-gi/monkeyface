@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Gray",
+    "age": 87,
+    "address": {
+        "street": "Garza Village",
+        "city": "New Ryan",
+        "state": "Rhode Island",
+        "zip": "74927"
+    },
+    "contact": {
+        "phone": "(384)989-3985x4667",
+        "servicePhone": "800544444"
+    },
+    "birthday": "1938-06-01",
+    "ip": "159.159.108.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Walk add because single this.\nOur wish expect American attack unit conference. Above heavy right. Six subject concern real.\nChair structure nature arm.",
+        "bio": "Future specific author new. Man popular could now. Everyone glass choose be she.\nProvide if anything section seven human step price. Half production together new guess indicate today."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
