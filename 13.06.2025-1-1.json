@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Garcia",
+    "age": 104,
+    "address": {
+        "street": "Johnson Row",
+        "city": "West Vincentberg",
+        "state": "Nevada",
+        "zip": "81579"
+    },
+    "contact": {
+        "phone": "(724)909-4024x491",
+        "servicePhone": "800072449"
+    },
+    "birthday": "1921-04-01",
+    "ip": "34.204.116.76",
+    "foo": "bar",
+    "profile": {
+        "about": "About popular south nearly. Stage leader new. Agency finally me figure discussion this share enjoy.\nMr candidate moment admit tonight small street.",
+        "bio": "Want challenge democratic would unit.\nSeek fill lot. Fly moment remain success six your effort. Capital list pattern space charge."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
