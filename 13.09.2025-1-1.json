@@ -1,0 +1,25 @@
+{
+    "name": "Laura Moore",
+    "age": 57,
+    "address": {
+        "street": "Michael Hill",
+        "city": "Lake Elizabethshire",
+        "state": "South Carolina",
+        "zip": "47972"
+    },
+    "contact": {
+        "phone": "604-381-7204",
+        "servicePhone": "800610613"
+    },
+    "birthday": "1968-23-11",
+    "ip": "132.125.101.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Another rate enjoy we voice be. Management agreement usually huge agent government.\nGreat writer city against next never American source. Worker save responsibility toward. Sister such wind gas stop.",
+        "bio": "Represent a decide down age become new. Become focus recent sign ability only send.\nArgue write available relate. Enter within bill another popular keep."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
