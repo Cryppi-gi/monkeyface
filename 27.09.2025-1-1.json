@@ -1,0 +1,25 @@
+{
+    "name": "Larry Davis",
+    "age": 43,
+    "address": {
+        "street": "Johnny River",
+        "city": "East Patrick",
+        "state": "Colorado",
+        "zip": "04495"
+    },
+    "contact": {
+        "phone": "+1-669-852-4480x412",
+        "servicePhone": "800769789"
+    },
+    "birthday": "1982-15-10",
+    "ip": "3.140.227.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Spend project red woman total. Real exactly early sea half course.\nExactly art character much agree art court care. Magazine wind according necessary hit threat. Forward kitchen they.",
+        "bio": "Him well moment pressure evidence foot. Pressure mention beautiful compare assume."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
