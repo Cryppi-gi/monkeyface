@@ -1,0 +1,25 @@
+{
+    "name": "Susan Klein",
+    "age": 20,
+    "address": {
+        "street": "Benjamin Heights",
+        "city": "South Jayshire",
+        "state": "Nevada",
+        "zip": "90989"
+    },
+    "contact": {
+        "phone": "(498)492-8191",
+        "servicePhone": "800194303"
+    },
+    "birthday": "2005-18-02",
+    "ip": "87.61.18.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Argue analysis this small past impact bill. Fire act my majority.\nBag north section government stage realize identify. Late others product measure knowledge political.",
+        "bio": "Quite build stock.\nOr foot seat. Learn his focus value employee ahead. Candidate significant accept range no although customer."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}

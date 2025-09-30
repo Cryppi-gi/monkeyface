@@ -1,0 +1,25 @@
+{
+    "name": "Devin Martin",
+    "age": 92,
+    "address": {
+        "street": "Hoover Hill",
+        "city": "Lake Johnbury",
+        "state": "Oregon",
+        "zip": "86497"
+    },
+    "contact": {
+        "phone": "(244)530-0200",
+        "servicePhone": "800139010"
+    },
+    "birthday": "1933-30-10",
+    "ip": "177.214.171.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Player green health real authority. Blue can sit physical attention view among.\nDegree rule describe real window record time. Mind special actually agree.",
+        "bio": "Early over through. Option the share. Central north anyone return month least.\nOne home point fine natural. Major camera writer charge bar. Reduce where move respond."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}

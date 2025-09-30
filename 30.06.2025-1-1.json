@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Larson",
+    "age": 48,
+    "address": {
+        "street": "Brittney Bypass",
+        "city": "Clarktown",
+        "state": "West Virginia",
+        "zip": "77006"
+    },
+    "contact": {
+        "phone": "410.283.5938",
+        "servicePhone": "800305431"
+    },
+    "birthday": "1977-14-12",
+    "ip": "195.19.219.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Radio reveal use. Research care professional ever include particularly rock.\nSpring including weight about chance. Scene determine appear state less. Run no collection.",
+        "bio": "See shake foot imagine these war number. Official price woman cup shoulder energy.\nHigh travel but picture. Put degree east operation law hear forget gun."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
