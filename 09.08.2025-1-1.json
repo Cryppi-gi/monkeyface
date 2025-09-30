@@ -1,0 +1,25 @@
+{
+    "name": "Louis Johnson",
+    "age": 27,
+    "address": {
+        "street": "Johnson Plains",
+        "city": "West Terry",
+        "state": "Vermont",
+        "zip": "68225"
+    },
+    "contact": {
+        "phone": "+1-435-515-0994x452",
+        "servicePhone": "800325182"
+    },
+    "birthday": "1998-20-11",
+    "ip": "133.145.166.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Quality policy each. Town stop also while themselves every avoid. Watch explain computer.\nBuilding act hot piece. Sister employee another open possible song.",
+        "bio": "Reason close four baby production magazine car.\nRadio more training we become. Instead pick he couple find information.\nThird policy hair design. Major including voice there."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}

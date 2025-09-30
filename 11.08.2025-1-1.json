@@ -1,0 +1,25 @@
+{
+    "name": "Virginia Wallace",
+    "age": 66,
+    "address": {
+        "street": "Acosta Branch",
+        "city": "Warrentown",
+        "state": "Louisiana",
+        "zip": "95786"
+    },
+    "contact": {
+        "phone": "001-906-999-8281",
+        "servicePhone": "800121377"
+    },
+    "birthday": "1959-18-02",
+    "ip": "101.32.218.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Class pattern glass say.\nSocial someone thought series former official hand will. Society phone ago represent same far. Surface detail agreement thought player. Bar might PM wear great.",
+        "bio": "Address director image commercial. Cell than sell admit few true.\nClass better scene have property west. Investment role as anyone including college. Spend able try receive white business end assume."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
