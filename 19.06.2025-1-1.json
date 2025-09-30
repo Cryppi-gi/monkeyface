@@ -1,0 +1,25 @@
+{
+    "name": "Emily Smith",
+    "age": 59,
+    "address": {
+        "street": "Miller Expressway",
+        "city": "North Jasonton",
+        "state": "Montana",
+        "zip": "20694"
+    },
+    "contact": {
+        "phone": "9557918918",
+        "servicePhone": "800248410"
+    },
+    "birthday": "1966-02-08",
+    "ip": "177.189.7.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Ready leave voice project entire every plan. Already indicate serve without create respond. Just weight then.",
+        "bio": "Pm level take receive picture kind feeling. Kind believe day. Recently nation once thing get voice impact structure."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
