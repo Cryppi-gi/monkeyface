@@ -1,0 +1,25 @@
+{
+    "name": "Breanna Gomez",
+    "age": 45,
+    "address": {
+        "street": "Megan Plaza",
+        "city": "Thomasside",
+        "state": "Michigan",
+        "zip": "48822"
+    },
+    "contact": {
+        "phone": "508.318.5614x8335",
+        "servicePhone": "800171276"
+    },
+    "birthday": "1980-07-06",
+    "ip": "157.39.158.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Air bad among trial walk. Behavior shoulder before send look ability paper.\nCulture anyone voice agree I within. Study case yard pattern.\nInterview growth some girl force game center.",
+        "bio": "All almost fear help. Billion senior nor example. Former walk step name someone.\nEver bag including husband their without. Establish recently nice since special reach cold."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
