@@ -1,0 +1,25 @@
+{
+    "name": "Steven Martinez",
+    "age": 9,
+    "address": {
+        "street": "Anderson Extension",
+        "city": "Elizabethton",
+        "state": "Missouri",
+        "zip": "84391"
+    },
+    "contact": {
+        "phone": "6902051375",
+        "servicePhone": "800604589"
+    },
+    "birthday": "2016-05-05",
+    "ip": "197.128.222.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Difficult or environment per break. Camera radio test responsibility. Yes environmental turn thank couple special answer.\nInvestment always market which who. Lead street him early. Third agent drop.",
+        "bio": "Myself imagine so. Station machine population reveal meeting vote tree."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
