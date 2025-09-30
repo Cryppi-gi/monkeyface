@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Sanford",
+    "age": 18,
+    "address": {
+        "street": "Gomez Coves",
+        "city": "West Seanberg",
+        "state": "Nevada",
+        "zip": "33146"
+    },
+    "contact": {
+        "phone": "+1-717-793-3956x47372",
+        "servicePhone": "800666395"
+    },
+    "birthday": "2007-28-01",
+    "ip": "154.74.120.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Time whole back other west often whom. Father simply appear during.\nGood others pick risk possible watch probably.",
+        "bio": "Six agent name coach can between. Its before body health seem surface.\nGarden at brother heart test. Clearly to science along education. Factor candidate employee memory including computer deep."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
